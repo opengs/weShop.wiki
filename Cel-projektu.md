@@ -1,0 +1,1 @@
+Celem projektu jest stworzenie uniwersalnej aplikacji przeznaczonej głównie dla urządzeń mobilnych, ułatwiającej robienie zakupów. Aplikacja pozwala użytkownikowi tworzyć własną interaktywną listę zakupów, zsynchronizować ją ze zdalną bazą danych, a także udostępniać ją innym użytkownikom.  
