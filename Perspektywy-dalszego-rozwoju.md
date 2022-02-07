@@ -1,1 +1,3 @@
-...
+Istnieje masa możliwości rozwoju aplikacji weShop. Główna wizja polega na rozbudowie możliwości udostępniania własnej listy zakupów innym użytkownikom. Przykładowo dzieląc się ze znajomymi przepisem na jakieś danie, możliwe byłoby zamieszczenie linku do listy zakupów z potrzebnymi produktami. Lista dodawałaby się automatycznie do aplikacji po kliknięciu w link.  
+Gdyby sieci sklepów zdecydowały się współpracować z naszą aplikacją, mogłyby one tworzyć bazę produktów, które można w ich sklepach nabyć. Pozwoliłoby to na wygenerowanie w aplikacji najoptymalniejszej trasy zakupów (aby kupić wszystkie przedmioty z listy w możliwie jak najmniejszej ilości sklepów).  
+Ciekawym rozwiązaniem byłby również zaawansowany system inteligentnych powiadomień. Przypominałyby one o zrobieniu odpowiednich zakupów na przykład po wyjściu z pracy o określonej godzinie.
