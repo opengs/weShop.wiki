@@ -1,2 +1,2 @@
 Witaj na weShop wiki!  
-Po prawej stronie znajdziesz skip treści.
+Po prawej stronie znajdziesz spis treści.
